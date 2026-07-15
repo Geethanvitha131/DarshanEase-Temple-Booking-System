@@ -239,3 +239,9 @@ This project was developed as part of our academic curriculum to gain practical 
 ## 📜 License
 
 This project is developed for educational purposes.
+
+## Author
+
+Geethanvitha Nadendla
+
+This repository contains my implementation of the DarshanEase project, which was also developed as part of a team submission.
